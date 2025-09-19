@@ -1,6 +1,19 @@
 <app-header></app-header>
 
 <ion-content>
-  <app-navigation></app-navigation>
-  <app-task-list></app-task-list>
+  <app-navigation (segmentChange)="onSegmentChange($event)"></app-navigation>
+  @switch (selectedSegment) {
+    @case ('tasks') {
+      <app-task-list></app-task-list>
+    }
+    @case ('reviews') {
+      <app-review-list></app-review-list>
+    }
+    @case ('results') {
+      <app-result-list></app-result-list>
+    }
+    @default {
+      <div>Nincs találat</div>
+    }
+  }
 </ion-content>

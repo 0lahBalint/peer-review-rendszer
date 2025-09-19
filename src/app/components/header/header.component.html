@@ -2,7 +2,8 @@
   <ion-toolbar>
     <ion-title>Peer review rendszer</ion-title>
     <ion-buttons slot="end">
-      <ion-button>
+      <span>{{ userName }}</span>
+      <ion-button (click)="logout()">
         Kilépés
       </ion-button>
     </ion-buttons>

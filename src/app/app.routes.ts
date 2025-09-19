@@ -1,9 +1,11 @@
 import { Routes } from '@angular/router';
+import { AuthGuard } from './services/auth.guard';
 
 export const routes: Routes = [
   {
     path: 'home',
     loadComponent: () => import('./pages/home/home.page').then((m) => m.HomePage),
+    canActivate: [AuthGuard],
   },
   {
     path: '',
@@ -16,10 +18,12 @@ export const routes: Routes = [
   },
   {
     path: 'results',
-    loadComponent: () => import('./pages/results/results.page').then( m => m.ResultsPage)
+    loadComponent: () => import('./pages/results/results.page').then( m => m.ResultsPage),
+    canActivate: [AuthGuard],
   },
   {
     path: 'review',
-    loadComponent: () => import('./pages/review/review.page').then( m => m.ReviewPage)
+    loadComponent: () => import('./pages/review/review.page').then( m => m.ReviewPage),
+    canActivate: [AuthGuard],
   },
 ];

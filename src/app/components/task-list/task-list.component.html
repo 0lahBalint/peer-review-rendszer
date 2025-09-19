@@ -1,7 +1,7 @@
 <ion-card>
 	<ion-card-header>
 		<ion-card-title>
-			<ion-icon name="list-outline" style="vertical-align: middle;"></ion-icon>
+			<ion-icon name="document-text-outline"></ion-icon>
 			&nbsp;Aktív feladatok
 		</ion-card-title>
 	</ion-card-header>
@@ -14,21 +14,11 @@
 				<ion-col>Státusz</ion-col>
 				<ion-col>Műveletek</ion-col>
 			</ion-row>
+			@for (item of userTasks; track item.courseName) {
 			<ion-row>
-				<ion-col>Webfejlesztési keretrendszerek</ion-col>
-				<ion-col>3. mérföldkő</ion-col>
-				<ion-col>2025.11.09.</ion-col>
-				<ion-col>
-					<ion-badge color="success">beküldve</ion-badge>
-				</ion-col>
-				<ion-col>
-					<ion-button color="medium" size="small" shape="round">módosítás</ion-button>
-				</ion-col>
-			</ion-row>
-			<ion-row>
-				<ion-col>Webfejlesztési keretrendszerek</ion-col>
-				<ion-col>2. mérföldkő</ion-col>
-				<ion-col>2025.10.09.</ion-col>
+				<ion-col>{{ item.courseName }}</ion-col>
+				<ion-col>{{ item.task.name }}</ion-col>
+				<ion-col>{{ item.task.deadline | date:'yyyy.MM.dd.' }}</ion-col>
 				<ion-col>
 					<ion-badge color="light">beküldésre vár</ion-badge>
 				</ion-col>
@@ -36,16 +26,7 @@
 					<ion-button color="medium" size="small" shape="round">beküldés</ion-button>
 				</ion-col>
 			</ion-row>
-			<ion-row>
-				<ion-col>Webfejlesztési keretrendszerek</ion-col>
-				<ion-col>1. mérföldkő</ion-col>
-				<ion-col>2025.09.09.</ion-col>
-				<ion-col>
-					<ion-badge color="danger">lejárt</ion-badge>
-				</ion-col>
-				<ion-col>
-				</ion-col>
-			</ion-row>
+			}
 		</ion-grid>
 	</ion-card-content>
 </ion-card>

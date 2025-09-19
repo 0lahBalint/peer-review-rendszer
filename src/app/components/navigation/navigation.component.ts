@@ -1,5 +1,5 @@
-import { Component, OnInit } from '@angular/core';
-import { IonContent, IonList, IonItem, IonLabel, IonIcon, IonSegment, IonSegmentButton } from '@ionic/angular/standalone';
+import { Component, OnInit, Output, EventEmitter } from '@angular/core';
+import {IonSegment, IonSegmentButton } from '@ionic/angular/standalone';
 
 @Component({
   selector: 'app-navigation',
@@ -7,10 +7,14 @@ import { IonContent, IonList, IonItem, IonLabel, IonIcon, IonSegment, IonSegment
   styleUrls: ['./navigation.component.scss'],
   imports: [IonSegment, IonSegmentButton],
 })
-export class NavigationComponent  implements OnInit {
+export class NavigationComponent implements OnInit {
+  @Output() segmentChange = new EventEmitter<string>();
 
   constructor() { }
 
   ngOnInit() {}
 
+  onSegmentChange(event: any) {
+    this.segmentChange.emit(event.detail.value);
+  }
 }
