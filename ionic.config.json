@@ -1,0 +1,7 @@
+{
+  "name": "peer-review-system",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
