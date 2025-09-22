@@ -1,3 +1,30 @@
-<p>
-  result-list works!
-</p>
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>
+      <ion-icon name="checkmark-circle-outline"></ion-icon>
+      &nbsp;Eredmények
+    </ion-card-title>
+  </ion-card-header>
+  <ion-card-content>
+    <ion-grid>
+      <ion-row>
+        <ion-col>Kurzus</ion-col>
+        <ion-col>Feladat</ion-col>
+        <ion-col>Átlagpontszám</ion-col>
+        <ion-col>Minimum ponthatár</ion-col>
+        <ion-col>Műveletek</ion-col>
+      </ion-row>
+      @for (item of userResults; track item.courseName) {
+      <ion-row>
+        <ion-col>{{ item.courseName }}</ion-col>
+        <ion-col>{{ item.taskName }}</ion-col>
+        <ion-col>{{ item.avgScore }}</ion-col>
+        <ion-col>{{ item.minScore }}</ion-col>
+        <ion-col>
+          <ion-button color="success">Részletek</ion-button>
+        </ion-col>
+      </ion-row>
+      }
+    </ion-grid>
+  </ion-card-content>
+</ion-card>

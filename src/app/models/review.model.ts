@@ -22,6 +22,11 @@ export const reviews: Review[] = [
 		{ question: 'Frontend', score: 9 },
 		{ question: 'Backend', score: 10 },
 		{ question: 'Kódminőség', score: 10 }
+	]),
+	new Review('R3', 'S2', 'ABC123', [
+		{ question: 'Frontend', score: 9 },
+		{ question: 'Backend', score: 10 },
+		{ question: 'Kódminőség', score: 10 }
 	])
 ];
 

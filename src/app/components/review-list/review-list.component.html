@@ -10,12 +10,21 @@
       <ion-row>
         <ion-col>Kurzus</ion-col>
         <ion-col>Feladat</ion-col>
-        <ion-col>Kötelező értékelések</ion-col>
         <ion-col>Határidő</ion-col>
         <ion-col>Státusz</ion-col>
         <ion-col>Műveletek</ion-col>
       </ion-row>
-      
+      @for (item of userReviews; track item.taskName + '-' + item.reviewDeadline) {
+      <ion-row>
+        <ion-col>{{ item.courseName }}</ion-col>
+        <ion-col>{{ item.taskName }}</ion-col>
+        <ion-col>{{ item.reviewDeadline | date:'yyyy.MM.dd.' }}</ion-col>
+        <ion-col>{{ item.status }}</ion-col>
+        <ion-col>
+          <ion-button color="primary" [routerLink]="['/review', item.taskId]">Értékelés</ion-button>
+        </ion-col>
+      </ion-row>
+      }
     </ion-grid>
   </ion-card-content>
 </ion-card>
