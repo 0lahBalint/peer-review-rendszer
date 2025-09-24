@@ -1,2 +1,103 @@
 <app-header></app-header>
-
+<ion-content>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>
+        <ion-icon name="checkmark-circle-outline"></ion-icon>
+        Eredmények
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-grid>
+        <ion-row>
+          <ion-col>
+            <ion-card>
+              <ion-card-header>
+                <ion-card-title>Összpontszám</ion-card-title>
+              </ion-card-header>
+              <ion-card-content>30</ion-card-content>
+            </ion-card>
+          </ion-col>
+          <ion-col>
+            <ion-card>
+              <ion-card-header>
+                <ion-card-title>Minimum ponthatár</ion-card-title>
+              </ion-card-header>
+              <ion-card-content>12</ion-card-content>
+            </ion-card>
+          </ion-col>
+          <ion-col>
+            <ion-card>
+              <ion-card-header>
+                <ion-card-title>Szórás</ion-card-title>
+              </ion-card-header>
+              <ion-card-content>0</ion-card-content>
+            </ion-card>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>Részletes eredmények</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          <ion-grid>
+            <ion-row>
+              <ion-col><b>Kritérium</b></ion-col>
+              <ion-col><b>1. Értékelő</b></ion-col>
+              <ion-col><b>2. Értékelő</b></ion-col>
+              <ion-col><b>Összesen</b></ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col>Frontend</ion-col>
+              <ion-col>10/10</ion-col>
+              <ion-col>10/10</ion-col>
+              <ion-col>20/20</ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col>Backend</ion-col>
+              <ion-col>10/10</ion-col>
+              <ion-col>10/10</ion-col>
+              <ion-col>20/20</ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col>Kódminőség</ion-col>
+              <ion-col>10/10</ion-col>
+              <ion-col>10/10</ion-col>
+              <ion-col>20/20</ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-card-content>
+      </ion-card>
+      <ion-card>
+        <ion-card-content>
+          <ion-grid>
+            <ion-row>
+              <ion-col><b>1. Értékelő</b></ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col>Nagyon jó lett a program!</ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-card-content>
+      </ion-card>
+      <ion-card>
+        <ion-card-content>
+          <ion-grid>
+            <ion-row>
+              <ion-col><b>2. Értékelő</b></ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col>Szép munka!</ion-col>
+            </ion-row>
+          </ion-grid>
+        </ion-card-content>
+      </ion-card>
+      <ion-row>
+        <ion-col class="ion-text-end">
+          <ion-button color="medium" fill="outline" [routerLink]="['/home']">Vissza a főoldalra</ion-button>
+        </ion-col>
+      </ion-row>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

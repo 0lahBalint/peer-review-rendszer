@@ -34,4 +34,12 @@
 
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
-//@import '@ionic/angular/css/palettes/dark.system.css';
+
+:root {
+	--ion-color-peer: #7883C9;
+	--ion-color-peer-rgb: 120, 131, 201;
+	--ion-color-peer-contrast: #ffffff;
+	--ion-color-peer-contrast-rgb: 255, 255, 255;
+	--ion-color-peer-shade: #6a74b1;
+	--ion-color-peer-tint: #8a95d2;
+}

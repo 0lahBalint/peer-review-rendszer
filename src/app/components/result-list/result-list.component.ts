@@ -6,17 +6,18 @@ import { courses } from '../../models/course.model';
 import { tasks } from '../../models/task.model';
 import { submissions } from '../../models/submission.model';
 import { reviews } from '../../models/review.model';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-result-list',
   templateUrl: './result-list.component.html',
   styleUrls: ['./result-list.component.scss'],
-  imports: [CommonModule, IonCard, IonCardHeader, IonCardTitle, IonIcon, IonCardContent, IonGrid, IonRow, IonCol, IonButton],
+  imports: [CommonModule, IonCard, IonCardHeader, IonCardTitle, IonIcon, IonCardContent, IonGrid, IonRow, IonCol, IonButton, RouterModule],
 })
 export class ResultListComponent implements OnInit {
   constructor(private authService: AuthService) {}
 
-  get userResults(): { courseName: string, taskName: string, avgScore: number, minScore: number }[] {
+  get userResults(): { courseName: string, taskName: string, avgScore: number, minScore: number, taskId: string, submissionId: string }[] {
     const user = this.authService.getUser();
     if (!user) return [];
     // Saját beadások
@@ -41,10 +42,12 @@ export class ResultListComponent implements OnInit {
           courseName: course.name,
           taskName: task.name,
           avgScore: Math.round(avgScore * 100) / 100,
-          minScore: task.minScore
+          minScore: task.minScore,
+          taskId: task.id,
+          submissionId: submission.id
         };
       })
-      .filter((item: any): item is { courseName: string, taskName: string, avgScore: number, minScore: number } => item !== null);
+      .filter((item: any): item is { courseName: string, taskName: string, avgScore: number, minScore: number, taskId: string, submissionId: string } => item !== null);
   }
 
   ngOnInit() {}

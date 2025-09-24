@@ -21,7 +21,7 @@
         <ion-col>{{ item.avgScore }}</ion-col>
         <ion-col>{{ item.minScore }}</ion-col>
         <ion-col>
-          <ion-button color="success">Részletek</ion-button>
+          <ion-button color="success" [routerLink]="['/results', item.taskId, item.submissionId]">Részletek</ion-button>
         </ion-col>
       </ion-row>
       }

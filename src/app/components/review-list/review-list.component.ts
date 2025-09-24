@@ -17,7 +17,7 @@ import { RouterModule } from '@angular/router';
 export class ReviewListComponent implements OnInit {
   constructor(private authService: AuthService) { }
 
-  get userReviews(): { courseName: string, taskName: string, taskId: string, reviewDeadline: Date, status: string }[] {
+  get userReviews(): { courseName: string, taskName: string, taskId: string, submissionId: string, reviewDeadline: Date, status: string }[] {
     const user = this.authService.getUser();
     if (!user) return [];
     // Saját beadások
@@ -39,11 +39,12 @@ export class ReviewListComponent implements OnInit {
           courseName: course.name,
           taskName: task.name,
           taskId: task.id,
+          submissionId: submission.id,
           reviewDeadline: task.reviewDeadline,
           status
         };
       })
-      .filter((item: any): item is { courseName: string, taskName: string, taskId: string, reviewDeadline: Date, status: string } => item !== null);
+      .filter((item: any): item is { courseName: string, taskName: string, taskId: string, submissionId: string, reviewDeadline: Date, status: string } => item !== null);
   }
 
   ngOnInit() {}

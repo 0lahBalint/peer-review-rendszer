@@ -1,60 +1,72 @@
 <app-header></app-header>
 <ion-content>
-    <ion-card>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>
+        Értékelés
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-grid>
+        <ion-row>
+          <ion-col>
+            <ion-button color="success">Projekt megtekintése</ion-button>
+          </ion-col>
+          <ion-col class="ion-text-end">
+            <ion-button color="medium" fill="outline" [routerLink]="['/home']">Vissza a főoldalra</ion-button>
+          </ion-col>
+          <ion-col class="ion-text-end">
+            <ion-card>
+              <ion-card-content>
+                <ion-label>Hátralévő idő</ion-label>
+                <ion-label>3:22</ion-label>
+              </ion-card-content>
+            </ion-card>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+      <ion-card>
         <ion-card-header>
-            <ion-card-title>
-                &nbsp;Értékelés
-            </ion-card-title>
+          <ion-card-title>Értékelés</ion-card-title>
         </ion-card-header>
         <ion-card-content>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-                <ion-button color="success">Projekt megtekintése</ion-button>
-                <ion-button color="medium" fill="outline" [routerLink]="['/home']">Vissza a főoldalra</ion-button>
-                <ion-card style="padding: 0.5rem 1rem; min-width: 120px; text-align: center;">
-                    <div style="font-size: 0.9rem; color: #666;">Hátralévő idő</div>
-                    <div style="font-size: 2rem; font-weight: bold;">3:22</div>
-                </ion-card>
-            </div>
-            <ion-card>
-                <ion-card-header>
-                    <ion-card-title>Értékelés</ion-card-title>
-                </ion-card-header>
-                <ion-card-content>
-                    <ion-grid>
-                        <ion-row>
-                            <ion-col size="8"><b>Leírás</b></ion-col>
-                            <ion-col size="4"><b>Pontozás</b></ion-col>
-                        </ion-row>
-                        <ion-row>
-                            <ion-col size="8">10 modul megvalósítása (1 modul 0,5 pont)</ion-col>
-                            <ion-col size="4">
-                                <ion-range min="0" max="5" step="1" value="0">
-                                    <ion-label slot="start">0</ion-label>
-                                    <ion-label slot="end">5</ion-label>
-                                </ion-range>
-                            </ion-col>
-                        </ion-row>
-                        <ion-row>
-                            <ion-col size="8">3 Pipe megvalósítása (1 Pipe 1 pont)</ion-col>
-                            <ion-col size="4">
-                                <ion-range min="0" max="3" step="1" value="0">
-                                    <ion-label slot="start">0</ion-label>
-                                    <ion-label slot="end">3</ion-label>
-                                </ion-range>
-                            </ion-col>
-                        </ion-row>
-                    </ion-grid>
-                </ion-card-content>
-            </ion-card>
-            <ion-card style="margin-top: 1rem;">
-                <ion-card-content>
-                    <ion-textarea placeholder="Írja ide kommentjét"></ion-textarea>
-                </ion-card-content>
-            </ion-card>
-            <div style="display: flex; justify-content: flex-end; gap: 1rem; margin-top: 1rem;">
-                <ion-button color="medium">Mentés</ion-button>
-                <ion-button color="primary">Beküldés</ion-button>
-            </div>
+          <ion-grid>
+            <ion-row>
+              <ion-col size="8"><b>Leírás</b></ion-col>
+              <ion-col size="4"><b>Pontozás</b></ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col size="8">10 modul megvalósítása (1 modul 0,5 pont)</ion-col>
+              <ion-col size="4">
+                <ion-range min="0" max="5" step="1" value="0">
+                  <ion-label slot="start">0</ion-label>
+                  <ion-label slot="end">5</ion-label>
+                </ion-range>
+              </ion-col>
+            </ion-row>
+            <ion-row>
+              <ion-col size="8">3 Pipe megvalósítása (1 Pipe 1 pont)</ion-col>
+              <ion-col size="4">
+                <ion-range min="0" max="3" step="1" value="0">
+                  <ion-label slot="start">0</ion-label>
+                  <ion-label slot="end">3</ion-label>
+                </ion-range>
+              </ion-col>
+            </ion-row>
+          </ion-grid>
         </ion-card-content>
-    </ion-card>
+      </ion-card>
+      <ion-card>
+        <ion-card-content>
+          <ion-textarea placeholder="Írja ide kommentjét"></ion-textarea>
+        </ion-card-content>
+      </ion-card>
+      <ion-row>
+        <ion-col class="ion-text-end">
+          <ion-button color="medium">Mentés</ion-button>
+          <ion-button color="primary">Beküldés</ion-button>
+        </ion-col>
+      </ion-row>
+    </ion-card-content>
+  </ion-card>
 </ion-content>

@@ -17,13 +17,13 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/login/login.page').then( m => m.LoginPage)
   },
   {
-    path: 'results',
-    loadComponent: () => import('./pages/results/results.page').then( m => m.ResultsPage),
+    path: 'results/:taskId/:submissionId',
+    loadComponent: () => import('./pages/results/results.page').then(m => m.ResultsPage),
     canActivate: [AuthGuard],
   },
   {
-    path: 'review',
-    loadComponent: () => import('./pages/review/review.page').then( m => m.ReviewPage),
+    path: 'review/:taskId/:submissionId',
+    loadComponent: () => import('./pages/review/review.page').then(m => m.ReviewPage),
     canActivate: [AuthGuard],
   },
 ];

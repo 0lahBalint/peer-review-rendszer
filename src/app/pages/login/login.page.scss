@@ -1,0 +1,57 @@
+.login-bg {
+	--background: #EEF1DA;
+	background: #EEF1DA;
+	min-height: 100vh;
+}
+
+.login-center {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+}
+
+.login-card {
+	background: #fff;
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+	padding: 2.5rem 2rem;
+	width: 340px;
+	max-width: 90vw;
+	min-height: 340px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.login-title {
+	text-align: center;
+	font-weight: medium;
+	font-size: 1.4rem;
+}
+
+.login-input {
+	margin-bottom: 1.2rem;
+}
+
+.login-btn {
+				margin-top: 1.2rem;
+				border-radius: 24px;
+				font-size: 1rem;
+				font-weight: 500;
+				letter-spacing: 0.01em;
+				::ng-deep .button-native,
+				::ng-deep .button-inner {
+					background: #7883C9 !important;
+					color: #fff !important;
+					border-radius: 24px !important;
+				}
+		}
+
+		.login-btn-text {
+			text-transform: lowercase;
+		}
+		.login-btn-text:first-letter {
+			text-transform: uppercase;
+		}
+

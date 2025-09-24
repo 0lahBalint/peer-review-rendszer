@@ -2,7 +2,7 @@
   <div class="login-center">
     <ion-card class="login-card">
       <ion-card-header>
-        <ion-card-title>Peer review rendszer</ion-card-title>
+        <ion-card-title class="login-title">Peer review rendszer</ion-card-title>
       </ion-card-header>
       <ion-card-content>
         <form (ngSubmit)="login()">
@@ -12,7 +12,9 @@
           <ion-item lines="none" class="login-input">
             <ion-input placeholder="Jelszó" type="password" [(ngModel)]="password" name="password"></ion-input>
           </ion-item>
-          <ion-button expand="block" class="login-btn" color="primary" (click)="login()">Bejelentkezés</ion-button>
+          <ion-button expand="block" class="login-btn" color="primary" (click)="login()">
+            <span class="login-btn-text">Bejelentkezés</span>
+          </ion-button>
         </form>
       </ion-card-content>
     </ion-card>
