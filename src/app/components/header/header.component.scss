@@ -1,0 +1,32 @@
+ion-header {
+  ion-toolbar {
+    --background: #EEF1DA;
+    --color: white;
+    padding: 0 16px;
+  }
+
+  ion-title {
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+
+  ion-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    span {
+      color: #707070;
+      font-size: 0.9rem;
+    }
+
+    ion-button {
+      --color: white;
+      --background: #7883C9;
+      text-transform: none;
+      font-size: 0.9rem;
+      margin: 0;
+    }
+  }
+}

@@ -1,0 +1,32 @@
+ion-card {
+  margin: 16px 70px;
+}
+
+ion-row {
+  border-bottom: 1px solid #e0e0e0;
+  align-items: center;
+  min-height: 44px;
+  
+  &:first-child {
+    font-weight: bold;
+    border-bottom: 2px solid #ccc;
+  }
+  
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+ion-col {
+  color: #000000;
+  padding: 10px 16px;
+}
+
+ion-badge {
+  background: #f0f0f0;
+  color: #333;
+}
+
+ion-card-title {
+  padding:10px 20px;
+}

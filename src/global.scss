@@ -36,10 +36,22 @@
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 
 :root {
-	--ion-color-peer: #7883C9;
-	--ion-color-peer-rgb: 120, 131, 201;
-	--ion-color-peer-contrast: #ffffff;
-	--ion-color-peer-contrast-rgb: 255, 255, 255;
-	--ion-color-peer-shade: #6a74b1;
-	--ion-color-peer-tint: #8a95d2;
+  --ion-color-custom: #7883C9;
+  --ion-color-custom-rgb: 120, 131, 201;
+  --ion-color-custom-contrast: #ffffff;
+  --ion-color-custom-contrast-rgb: 255, 255, 255;
+  --ion-color-custom-shade: #6a73b1;
+  --ion-color-custom-tint: #868fce;
+}
+.ion-color-custom {
+  --ion-color-base: var(--ion-color-custom) !important;
+  --ion-color-base-rgb: var(--ion-color-custom-rgb) !important;
+  --ion-color-contrast: var(--ion-color-custom-contrast) !important;
+  --ion-color-contrast-rgb: var(--ion-color-custom-contrast-rgb) !important;
+  --ion-color-shade: var(--ion-color-custom-shade) !important;
+  --ion-color-tint: var(--ion-color-custom-tint) !important;
+}
+
+ion-button {
+  text-transform: none !important;
 }

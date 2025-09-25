@@ -21,7 +21,7 @@
         <ion-col>{{ item.reviewDeadline | date:'yyyy.MM.dd.' }}</ion-col>
         <ion-col>{{ item.status }}</ion-col>
         <ion-col>
-          <ion-button color="primary" [routerLink]="['/review', item.taskId, item.submissionId]">Értékelés</ion-button>
+          <ion-button color="primary" size="small" [routerLink]="['/review', item.taskId, item.submissionId]">Értékelés</ion-button>
         </ion-col>
       </ion-row>
       }
