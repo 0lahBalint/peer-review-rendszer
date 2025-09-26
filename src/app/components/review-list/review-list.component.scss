@@ -1,24 +1,24 @@
 ion-card {
-  margin: 16px 70px;
+  margin: 16px 20px;
 }
 
 ion-row {
   border-bottom: 1px solid #e0e0e0;
   align-items: center;
   min-height: 44px;
-  
+
   &:first-child {
     font-weight: bold;
     border-bottom: 2px solid #ccc;
   }
-  
+
   &:last-child {
     border-bottom: none;
   }
 }
 
 ion-col {
-  color: #000000;
+  color: #000;
   padding: 10px 16px;
 }
 
@@ -28,5 +28,74 @@ ion-badge {
 }
 
 ion-card-title {
-  padding:10px 20px;
+  padding: 10px 20px;
+}
+
+.scrollable-grid {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #7883C9 #f0f0f0;
+
+  &::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #7883C9;
+    border-radius: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: #6a73b1;
+  }
+}
+
+.scrollable-grid ion-grid {
+  min-width: 600px;
+  width: auto;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  ion-card {
+    margin: 16px 10px;
+  }
+
+  .scrollable-grid {
+    margin: 0 -10px;
+    padding: 0 10px;
+
+    ion-grid {
+      min-width: 100%;
+      width: max-content;
+    }
+  }
+
+  ion-col {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+
+  ion-button[size="small"] {
+    --padding-start: 12px;
+    --padding-end: 12px;
+    height: 32px;
+    font-size: 0.8rem;
+  }
+}
+
+.scrollable-grid {
+  position: relative;
+
+  @media (max-width: 768px) {
+    &:after {
+      opacity: 1;
+    }
+  }
 }
